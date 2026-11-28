@@ -3,7 +3,7 @@
 
 > **Pipe Cleaner Bouquets • Fuzzy Stems • Festive Decor • Handcrafted with love in India**  
 > Official Instagram: [@plush_crafts.in](https://www.instagram.com/plush_crafts.in/#)  
-> **Official WhatsApp for Orders: [+91 89890 60207](https://wa.me/918989060207)**
+> **Official WhatsApp for Orders: [+91 898XXXXXX7](https://wa.me/918989060207)**
 
 ---
 
